@@ -39,7 +39,7 @@ export async function fetchWhatsOn(
   const normalizedGenre = normalizeGenre(genres, itemType);
 
   const buildUrl = (useKey: boolean) => {
-    let url = `https://whatson-api.onrender.com/?page=${page}&append_to_response=original_title`;
+    let url = `https://whatson-api.onrender.com/?page=${page}&append_to_response=original_title&sort_by=popularity`;
     if (useKey && apiKey) {
       url += `&api_key=${apiKey}`;
     }
